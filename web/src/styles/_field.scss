@@ -1,0 +1,51 @@
+@use "typography" as type;
+
+.field {
+  display: grid;
+  gap: var(--space-6);
+
+  &__label {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-6);
+    color: var(--color-text-primary);
+
+    @include type.body-medium;
+  }
+
+  &__optional {
+    color: var(--color-text-muted);
+
+    @include type.label;
+  }
+
+  &__input {
+    width: 100%;
+    min-height: 2.5rem;
+    padding: 0 var(--space-12);
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-8);
+    background: var(--color-bg-canvas);
+    color: var(--color-text-primary);
+
+    @include type.body;
+
+    &::placeholder {
+      color: var(--color-text-muted);
+    }
+
+    &:hover {
+      border-color: var(--color-text-muted);
+    }
+
+    &:focus-visible {
+      border-color: var(--color-accent-default);
+      outline: none;
+      box-shadow: var(--shadow-focus);
+    }
+
+    &[aria-invalid="true"] {
+      border-color: var(--color-danger-text);
+    }
+  }
+}

@@ -1,0 +1,169 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 2rem;
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  border-bottom: 1px solid #e3dccf;
+}
+
+.header__logo {
+  color: #d9622b;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.header__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+
+.header__link {
+  color: #4b5b56;
+  font-family: system-ui, sans-serif;
+  font-size: 0.9375rem;
+  text-decoration: none;
+}
+
+.header__link:hover,
+.header__link:focus-visible,
+.header__link--current {
+  color: #d9622b;
+  text-decoration: underline;
+}
+
+.main {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 0 1.5rem 3rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 2.5rem;
+  align-items: center;
+  padding: 3rem 0;
+}
+
+.hero__title {
+  margin: 0 0 1rem;
+  font-size: 2.75rem;
+}
+
+.hero__intro {
+  margin: 0 0 1.5rem;
+  font-size: 1.1875rem;
+}
+
+.hero__img {
+  border-radius: 1rem;
+}
+
+.section {
+  padding: 1rem 0 2rem;
+}
+
+.section__title {
+  margin: 0 0 1.25rem;
+  font-size: 1.75rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  padding: 1.5rem;
+  border: 1px solid #e3dccf;
+  border-radius: 0.75rem;
+  background: #fff;
+}
+
+.card__title {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.card__text {
+  margin: 0 0 1rem;
+}
+
+.card__link {
+  font-family: system-ui, sans-serif;
+  font-size: 0.9375rem;
+}
+
+.content {
+  max-width: 44rem;
+  padding: 2.5rem 0;
+}
+
+.content__title {
+  margin: 0 0 1.25rem;
+  font-size: 2.5rem;
+}
+
+.content__heading {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.5rem;
+}
+
+.content__subheading {
+  margin: 1.5rem 0 0.5rem;
+  font-size: 1.125rem;
+}
+
+.content__text {
+  margin: 0 0 1rem;
+}
+
+.content__list {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+}
+
+.content__item {
+  margin-bottom: 0.25rem;
+}
+
+.content__img {
+  margin: 1.5rem 0;
+  border-radius: 1rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  background: #d9622b;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: #b44d1f;
+}
+
+.footer {
+  padding: 2rem 1.5rem;
+  background: #d9622b;
+  color: #e9f1ee;
+  font-family: system-ui, sans-serif;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.footer__text {
+  margin: 0 0 0.25rem;
+}

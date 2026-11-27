@@ -1,0 +1,92 @@
+@use "typography" as type;
+
+.site-manager {
+  display: grid;
+  gap: var(--space-12);
+
+  &__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-12);
+  }
+
+  &__title {
+    @include type.section-heading;
+  }
+
+  &__add {
+    flex-shrink: 0;
+  }
+
+  &__list {
+    display: grid;
+    border: 1px solid var(--color-border-default);
+    border-radius: var(--radius-12);
+    background: var(--color-bg-surface);
+    box-shadow: var(--shadow-card);
+  }
+
+  &__row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-12);
+    padding: var(--space-12) var(--space-16);
+
+    &:not(:first-child) {
+      border-top: 1px solid var(--color-border-default);
+    }
+  }
+
+  &__info {
+    display: grid;
+    flex: 1;
+    gap: var(--space-2);
+    min-width: 0;
+  }
+
+  &__name {
+    overflow: hidden;
+    color: var(--color-text-primary);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    @include type.body-medium;
+  }
+
+  &__url {
+    overflow: hidden;
+    color: var(--color-text-muted);
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    @include type.label;
+  }
+
+  &__edit {
+    flex-shrink: 0;
+  }
+
+  &__delete {
+    flex-shrink: 0;
+
+    &:hover {
+      border-color: var(--color-danger-line);
+      color: var(--color-danger-text);
+    }
+  }
+
+  &__edit-label,
+  &__delete-label {
+    @media (width < 30rem) {
+      @include type.visually-hidden;
+    }
+  }
+
+  &__empty {
+    color: var(--color-text-muted);
+
+    @include type.small;
+  }
+}

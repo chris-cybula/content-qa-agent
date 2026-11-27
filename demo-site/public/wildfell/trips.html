@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All trips | Wildfell</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="/wildfell/css/base.css">
+  <link rel="stylesheet" href="/wildfell/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="site-header__brand"><a class="logo" href="/wildfell/index.html"><span class="logo__mark" aria-hidden="true"></span><span class="logo__text">Wildfell</span></a></div>
+      <nav class="site-header__nav" aria-label="Main">
+        <a class="site-header__link" href="/wildfell/trips.html" aria-current="page">Trips</a>
+        <a class="site-header__link" href="/wildfell/skills.html">Skills</a>
+        <a class="site-header__link" href="/wildfell/kit-list.html">Kit list</a>
+        <a class="site-header__link" href="/wildfell/journal.html">Journal</a>
+        <a class="site-header__link" href="/wildfell/about.html">About</a>
+      </nav>
+      <a class="button site-header__cta" href="/wildfell/trips.html">Book a trip</a>
+    </div>
+  </header>
+  <section class="hero hero--page">
+    <div class="art art--hero art--fill" aria-hidden="true"><span class="art__sun"></span><span class="art__ridge art__ridge--back"></span><span class="art__ridge art__ridge--mid"></span><span class="art__ridge art__ridge--front"></span></div>
+    <div class="hero__inner">
+      <p class="hero__crumb">Trips</p>
+      <h1 class="hero__title">All trips</h1>
+      <p class="hero__text">Day walks, skills weekends and expeditions, graded from 1 (gentle) to 5 (serious).</p>
+    </div>
+  </section>
+  <main>
+    <section class="section section--band">
+      <div class="section__inner">
+        <div class="chips">
+        <button class="chips__item" type="button" data-filter-chip="all" data-state="active" aria-pressed="true">All trips</button>
+        <button class="chips__item" type="button" data-filter-chip="lake-district" data-state="idle" aria-pressed="false">Lake District</button>
+        <button class="chips__item" type="button" data-filter-chip="highlands" data-state="idle" aria-pressed="false">Highlands</button>
+        <button class="chips__item" type="button" data-filter-chip="snowdonia" data-state="idle" aria-pressed="false">Snowdonia</button>
+        <button class="chips__item" type="button" data-filter-chip="expeditions" data-state="idle" aria-pressed="false">Expeditions</button>
+        </div>
+        <div class="card-grid">
+      <article class="trip-card" data-trip-card data-regions="lake-district" data-state="shown">
+        <div class="art art--dusk trip-card__art" aria-hidden="true"><span class="art__sun"></span><span class="art__ridge art__ridge--back"></span><span class="art__ridge art__ridge--front"></span></div>
+        <div class="trip-card__body">
+          <p class="trip-card__meta"><span class="trip-card__grade">Grade 3</span><span>1 day</span></p>
+          <h2 class="trip-card__title">Helvellyn by Striding Edge</h2>
+          <p class="trip-card__foot"><span class="trip-card__price">From &pound;95</span><a class="trip-card__link" href="/wildfell/trips/helvellyn.html">View trip &rarr;</a></p>
+        </div>
+      </article>
+      <article class="trip-card" data-trip-card data-regions="highlands" data-state="shown">
+        <div class="art art--frost trip-card__art" aria-hidden="true"><span class="art__sun"></span><span class="art__ridge art__ridge--back"></span><span class="art__ridge art__ridge--front"></span></div>
+        <div class="trip-card__body">
+          <p class="trip-card__meta"><span class="trip-card__grade">Grade 2</span><span>3 days</span></p>
+          <h2 class="trip-card__title">Cairngorms winter skills</h2>
+          <p class="trip-card__foot"><span class="trip-card__price">From &pound;395</span><a class="trip-card__link" href="/wildfell/trips/cairngorms.html">View trip &rarr;</a></p>
+        </div>
+      </article>
+      <article class="trip-card" data-trip-card data-regions="lake-district" data-state="shown">
+        <div class="art art--forest trip-card__art" aria-hidden="true"><span class="art__sun"></span><span class="art__ridge art__ridge--back"></span><span class="art__ridge art__ridge--front"></span></div>
+        <div class="trip-card__body">
+          <p class="trip-card__meta"><span class="trip-card__grade">Grade 3</span><span>1 day</span></p>
+          <h2 class="trip-card__title">Scafell Pike at sunrise</h2>
+          <p class="trip-card__foot"><span class="trip-card__price">From &pound;110</span><a class="trip-card__link" href="mailto:bookings@wildfell.example">Ask about dates &rarr;</a></p>
+        </div>
+      </article>
+      <article class="trip-card" data-trip-card data-regions="highlands" data-state="shown">
+        <div class="art art--slate trip-card__art" aria-hidden="true"><span class="art__sun"></span><span class="art__ridge art__ridge--back"></span><span class="art__ridge art__ridge--front"></span></div>
+        <div class="trip-card__body">
+          <p class="trip-card__meta"><span class="trip-card__grade">Grade 4</span><span>1 day</span></p>
+          <h2 class="trip-card__title">Ben Nevis by the CMD arete</h2>
+          <p class="trip-card__foot"><span class="trip-card__price">From &pound;140</span><a class="trip-card__link" href="mailto:bookings@wildfell.example">Ask about dates &rarr;</a></p>
+        </div>
+      </article>
+      <article class="trip-card" data-trip-card data-regions="snowdonia" data-state="shown">
+        <div class="art art--dusk trip-card__art" aria-hidden="true"><span class="art__sun"></span><span class="art__ridge art__ridge--back"></span><span class="art__ridge art__ridge--front"></span></div>
+        <div class="trip-card__body">
+          <p class="trip-card__meta"><span class="trip-card__grade">Grade 2</span><span>2 days</span></p>
+          <h2 class="trip-card__title">Snowdonia wild camp</h2>
+          <p class="trip-card__foot"><span class="trip-card__price">From &pound;220</span><a class="trip-card__link" href="mailto:bookings@wildfell.example">Ask about dates &rarr;</a></p>
+        </div>
+      </article>
+      <article class="trip-card" data-trip-card data-regions="highlands expeditions" data-state="shown">
+        <div class="art art--plum trip-card__art" aria-hidden="true"><span class="art__sun"></span><span class="art__ridge art__ridge--back"></span><span class="art__ridge art__ridge--front"></span></div>
+        <div class="trip-card__body">
+          <p class="trip-card__meta"><span class="trip-card__grade">Grade 5</span><span>2 days</span></p>
+          <h2 class="trip-card__title">Skye Cuillin traverse</h2>
+          <p class="trip-card__foot"><span class="trip-card__price">From &pound;480</span><a class="trip-card__link" href="mailto:bookings@wildfell.example">Ask about dates &rarr;</a></p>
+        </div>
+      </article>
+        </div>
+      </div>
+    </section>
+    <section class="section section--deep" id="grading">
+      <div class="section__inner">
+        <h2 class="section__title">How we grade trips</h2>
+        <ol class="grading">
+        <li class="grading__item"><span class="grading__num">1</span><p class="grading__name">Gentle</p><p class="grading__text">Good paths, steady pace</p></li>
+        <li class="grading__item"><span class="grading__num">2</span><p class="grading__name">Steady</p><p class="grading__text">Long days, some steep ground</p></li>
+        <li class="grading__item"><span class="grading__num">3</span><p class="grading__name">Scrambly</p><p class="grading__text">Hands on rock, a head for heights</p></li>
+        <li class="grading__item"><span class="grading__num">4</span><p class="grading__name">Serious</p><p class="grading__text">Exposed ridges, winter kit</p></li>
+        <li class="grading__item"><span class="grading__num">5</span><p class="grading__name">Expert</p><p class="grading__text">Committing ground, ropes</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <script src="/wildfell/js/trips.js" defer></script>
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="logo" href="/wildfell/index.html"><span class="logo__mark" aria-hidden="true"></span><span class="logo__text">Wildfell</span></a>
+        <p class="site-footer__tagline">Guided adventures in the hills of Britain.</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <a class="site-footer__link" href="/wildfell/trips.html">Trips</a>
+        <a class="site-footer__link" href="/wildfell/skills.html">Skills</a>
+        <a class="site-footer__link" href="/wildfell/kit-list.html">Kit list</a>
+        <a class="site-footer__link" href="/wildfell/journal.html">Journal</a>
+        <a class="site-footer__link" href="/wildfell/about.html">About</a>
+      </nav>
+      <div class="site-footer__social">
+        <a class="site-footer__social-link" href="https://www.instagram.com/"><svg class="site-footer__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6"/></svg>Instagram</a>
+        <a class="site-footer__social-link" href="https://www.youtube.com/"><svg class="site-footer__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg>YouTube</a>
+        <a class="site-footer__social-link" href="mailto:hello@wildfell.example"><svg class="site-footer__icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Email</a>
+      </div>
+    </div>
+    <p class="site-footer__legal">&copy; 2026 Wildfell Adventures. A fictional brand made for the Content QA demo.</p>
+  </footer>
+</body>
+</html>

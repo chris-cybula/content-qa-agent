@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>http://localhost:8080/pell-and-sons/</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>http://localhost:8080/pell-and-sons/services.html</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>http://localhost:8080/pell-and-sons/boilers.html</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>http://localhost:8080/pell-and-sons/emergency.html</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>http://localhost:8080/pell-and-sons/about.html</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>http://localhost:8080/pell-and-sons/reviews.html</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
+  <url>
+    <loc>http://localhost:8080/pell-and-sons/contact.html</loc>
+    <lastmod>2026-11-23</lastmod>
+  </url>
+</urlset>

@@ -1,0 +1,23 @@
+# Git ignore
+# Secrets (.env), virtual env, caches, local demo videos and editor files. .env.example stays tracked.
+
+.env
+.env.*
+!.env.example
+
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+node_modules/
+
+videos/
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db

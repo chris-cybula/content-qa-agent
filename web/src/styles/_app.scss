@@ -1,0 +1,82 @@
+@use "typography" as type;
+
+.app {
+  display: grid;
+  grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+  min-height: 100vh;
+
+  @media (width < 48rem) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  &__column {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  &__main {
+    flex: 1;
+    padding: var(--space-28) var(--space-40) var(--space-48);
+
+    @media (width < 48rem) {
+      padding: var(--space-16) var(--space-16) var(--space-32);
+    }
+  }
+
+  &__content {
+    width: 100%;
+    max-width: var(--content-width);
+  }
+}
+
+.page-header {
+  display: grid;
+  gap: var(--space-6);
+
+  @media (width < 48rem) {
+    gap: var(--space-4);
+  }
+
+  &__title {
+    @include type.page-title;
+
+    @media (width < 48rem) {
+      @include type.page-title-mobile;
+    }
+  }
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-6);
+  justify-self: start;
+  color: var(--color-accent-default);
+
+  @include type.small;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.settings-page {
+  display: grid;
+  gap: var(--space-28);
+  padding-top: var(--space-8);
+
+  @media (width < 48rem) {
+    gap: var(--space-20);
+  }
+}
+
+.manage-sites-page {
+  display: grid;
+  gap: var(--space-28);
+  padding-top: var(--space-8);
+
+  @media (width < 48rem) {
+    gap: var(--space-20);
+  }
+}
